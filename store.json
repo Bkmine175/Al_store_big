@@ -42,6 +42,12 @@
       "icon": "https://github.com/Bkmine175/AL-STORE/raw/fb72e010bf42bc34fadf501aa3aaa83a20c47c62/icon_carbtitlink.png",
       "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V737838282/Jar.apk"
     },
+    {
+      "name": "Calvier Google",
+      "version": "1.3",
+      "icon": "https://github.com/Bkmine175/AL-STORE/raw/d81db321317262d43118afd445900dbe6c4035aa/icon_gobored.png",
+      "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V627282892/gboardnew.apk"
+    }, 
      {
       "name": "power Off",
       "version": "1.0.0",
