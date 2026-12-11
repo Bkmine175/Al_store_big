@@ -234,6 +234,18 @@
       "icon": "https://github.com/Bkmine175/AL-STORE/raw/358a2d0d59719248412dddee9a9f406d23cdd823/iconblackshade.png",
       "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V637282929/Black.Shade.apk"
     },
+    {
+      "name": "Yacine TV",
+      "version": "7.1",
+      "icon": "https://github.com/Bkmine175/AL-STORE/raw/52a8076caa7253b21ad4d1ee9af332505a9f0dd9/icon_yacinetvrouge.png",
+      "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V737382993/YacineTV_____V3.2.apk"
+    },
+    {
+      "name": "YTV pro",
+      "version": "2.1",
+      "icon": "https://github.com/Bkmine175/AL-STORE/raw/52a8076caa7253b21ad4d1ee9af332505a9f0dd9/icon_ytvpro.png",
+      "url": "https://github.com/Bkmine175/AL-STORE/releases/download/V7373883u/YTVPlayer-16.0.apk"
+    },
         {
       "name": "Yacine TV Black",
       "version": "3.1",
